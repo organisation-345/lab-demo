@@ -1,1 +1,1 @@
-line 1 from collab 1
+line 1 edited by collab2
